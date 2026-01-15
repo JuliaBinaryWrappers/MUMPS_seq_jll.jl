@@ -1,458 +1,168 @@
 [[MUMPS_seq]]
 arch = "aarch64"
-git-tree-sha1 = "17e5f6686181436fd92ca5a3fef4e9b74dc12c0f"
+git-tree-sha1 = "a3f21b9610874507232c87b762d73e978aa92cab"
 libgfortran_version = "5.0.0"
 os = "macos"
 
     [[MUMPS_seq.download]]
-    sha256 = "369698aa3273b0542773510d5a6a70fa6a0b660faedcceca0282f811c4259d0e"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.aarch64-apple-darwin-libgfortran5.tar.gz"
+    sha256 = "2f1fced89e6326b0355f87e2fa715e94ca5696a8c8bcdfa4afbbe8f9d5a6d928"
+    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.200+0/MUMPS_seq.v500.800.200.aarch64-apple-darwin-libgfortran5.tar.gz"
 [[MUMPS_seq]]
 arch = "aarch64"
-git-tree-sha1 = "2fed5f641b6e9efd79ae041d21c1c8a9fe7df22a"
-libc = "glibc"
-libgfortran_version = "3.0.0"
-os = "linux"
-
-    [[MUMPS_seq.download]]
-    sha256 = "187a322b8cce8d9cda1b8fe37f87ad940b2d12328ae4096c4ed52c155c4a62dd"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.aarch64-linux-gnu-libgfortran3.tar.gz"
-[[MUMPS_seq]]
-arch = "aarch64"
-git-tree-sha1 = "3e281f3555cad857de63d3a7cc94610ad0730acb"
-libc = "glibc"
-libgfortran_version = "4.0.0"
-os = "linux"
-
-    [[MUMPS_seq.download]]
-    sha256 = "e6f95330f895412f1c53d613f5f196ed1bb7065813ec5199a8738e7f9450310c"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.aarch64-linux-gnu-libgfortran4.tar.gz"
-[[MUMPS_seq]]
-arch = "aarch64"
-git-tree-sha1 = "7a21dccf54092986c00c346b41bda1296b563909"
+git-tree-sha1 = "7dd6cd80555945b473c43ec2d6770e9549fe487b"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[MUMPS_seq.download]]
-    sha256 = "b3d728a9d0f65e0e13874d92108d024d7f18f0b6454553d29009fd7506bc198f"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.aarch64-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "18b929328fb15d8091637a18f7411f3ad9324f64f06eb73684dbd746cc018154"
+    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.200+0/MUMPS_seq.v500.800.200.aarch64-linux-gnu-libgfortran5.tar.gz"
 [[MUMPS_seq]]
 arch = "aarch64"
-git-tree-sha1 = "23bba9fd15bbdaf5b17f49c420a6e075895b0ac5"
-libc = "musl"
-libgfortran_version = "3.0.0"
-os = "linux"
-
-    [[MUMPS_seq.download]]
-    sha256 = "a0e93b80f2c0e0817c50d1f901854be41a9024936851ed2493ed9c3bd92edcc1"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.aarch64-linux-musl-libgfortran3.tar.gz"
-[[MUMPS_seq]]
-arch = "aarch64"
-git-tree-sha1 = "e15346adfb45b9572386105003f0eb268fd6b6c1"
+git-tree-sha1 = "c8c8e5b2739dfa66b25b2a546dfb519e5b1c088b"
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[MUMPS_seq.download]]
-    sha256 = "3f82be17a23f43c062a8d20059392138692df372ce2de3fa7fd6327ed1d153af"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.aarch64-linux-musl-libgfortran5.tar.gz"
+    sha256 = "665a6490bbf7783df5e2976ffbfc66cda4757c89827dbcd03bd91f843fbc534b"
+    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.200+0/MUMPS_seq.v500.800.200.aarch64-linux-musl-libgfortran5.tar.gz"
 [[MUMPS_seq]]
 arch = "aarch64"
-git-tree-sha1 = "72f6090e826e110faca1c9acc968325d5c19cc4a"
+git-tree-sha1 = "dd0287352a58165633c25443bf2dcda81f51666c"
 libgfortran_version = "5.0.0"
 os = "freebsd"
 
     [[MUMPS_seq.download]]
-    sha256 = "b9a2dd63a5f99a2afbee3ed38f1b1b78a778b9d88cc34a4cd273228238b82ed0"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.aarch64-unknown-freebsd-libgfortran5.tar.gz"
+    sha256 = "250f879e47b37bcd872b730cd033903e75338a749e4ea8af1f7fec3780acb93a"
+    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.200+0/MUMPS_seq.v500.800.200.aarch64-unknown-freebsd-libgfortran5.tar.gz"
 [[MUMPS_seq]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "b334f12a9d73e0281341a6478920f4cf9a40d4bb"
-libc = "glibc"
-libgfortran_version = "3.0.0"
-os = "linux"
-
-    [[MUMPS_seq.download]]
-    sha256 = "2838c907be1bfb6ebf8a99ddbdb389704794c1e8f67bb4de418c976e08ecc073"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.armv6l-linux-gnueabihf-libgfortran3.tar.gz"
-[[MUMPS_seq]]
-arch = "armv6l"
-call_abi = "eabihf"
-git-tree-sha1 = "ba60598a02a77236647223f434e289d347ea2864"
-libc = "glibc"
-libgfortran_version = "4.0.0"
-os = "linux"
-
-    [[MUMPS_seq.download]]
-    sha256 = "c63e91850a4e5dbfb315f22831d87f59bf7ee93156f71ee4172f1cb4fdf1dedb"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.armv6l-linux-gnueabihf-libgfortran4.tar.gz"
-[[MUMPS_seq]]
-arch = "armv6l"
-call_abi = "eabihf"
-git-tree-sha1 = "7c79e6c427b0a6e3d3dd96f2f03ae6d013729bdb"
+git-tree-sha1 = "dee64c30bf984ee0dfc49c6d210c7ca438ae6c7a"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[MUMPS_seq.download]]
-    sha256 = "3f75076b3bfea44905cfebc6c9bedc7e99527523977518b7c878621c129f3be5"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.armv6l-linux-gnueabihf-libgfortran5.tar.gz"
+    sha256 = "03f7db3a7cf4867305076c063366a367b57d26da4a0e754a3b5edea956388ccd"
+    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.200+0/MUMPS_seq.v500.800.200.armv6l-linux-gnueabihf-libgfortran5.tar.gz"
 [[MUMPS_seq]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "4b0a9148a37702f2831bdce7ee39ae544208ec6b"
-libc = "musl"
-libgfortran_version = "3.0.0"
-os = "linux"
-
-    [[MUMPS_seq.download]]
-    sha256 = "fa6d013220910b06f2ff8378894f0df13d4399d1a25c5a4676a792866bd99034"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.armv6l-linux-musleabihf-libgfortran3.tar.gz"
-[[MUMPS_seq]]
-arch = "armv6l"
-call_abi = "eabihf"
-git-tree-sha1 = "81d7919829b302216473f149d11ef8c6be064b35"
-libc = "musl"
-libgfortran_version = "4.0.0"
-os = "linux"
-
-    [[MUMPS_seq.download]]
-    sha256 = "f6626365da09fe5fa4794100f3c7391e21bbf400ed1ddb2b90adefebb1f5b449"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.armv6l-linux-musleabihf-libgfortran4.tar.gz"
-[[MUMPS_seq]]
-arch = "armv6l"
-call_abi = "eabihf"
-git-tree-sha1 = "476551ed19da7b3dcf3f897020e3aed65bf8fb79"
+git-tree-sha1 = "c35bb52f5dc217677373734a966d9224c0c5e2aa"
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[MUMPS_seq.download]]
-    sha256 = "d481fc7d89641157367f29086183f59d61430098146001bb61d364a5d35dc023"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.armv6l-linux-musleabihf-libgfortran5.tar.gz"
+    sha256 = "f5d99d2aacb35ae718e42e091c82f25c5b0ac6ba583d91c0ea3f051de1b5691a"
+    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.200+0/MUMPS_seq.v500.800.200.armv6l-linux-musleabihf-libgfortran5.tar.gz"
 [[MUMPS_seq]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "e77e3f631433e45673188fbc0368ebf7c594407f"
-libc = "glibc"
-libgfortran_version = "3.0.0"
-os = "linux"
-
-    [[MUMPS_seq.download]]
-    sha256 = "3e1ff246b85ffa06f97f1fe3aab99a9bab183fd87acf09fbf76a94a0bdceb707"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.armv7l-linux-gnueabihf-libgfortran3.tar.gz"
-[[MUMPS_seq]]
-arch = "armv7l"
-call_abi = "eabihf"
-git-tree-sha1 = "6aeb823c5d30a4290cd9f721834e8e50f6be3bbf"
-libc = "glibc"
-libgfortran_version = "4.0.0"
-os = "linux"
-
-    [[MUMPS_seq.download]]
-    sha256 = "7f76133fe3dae0ea95178213d5fb7d7603d3d3054193681fc403b3796d98d350"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.armv7l-linux-gnueabihf-libgfortran4.tar.gz"
-[[MUMPS_seq]]
-arch = "armv7l"
-call_abi = "eabihf"
-git-tree-sha1 = "956946613cbed6886efa784a5592236d8310211f"
+git-tree-sha1 = "f0fff4e37ed6f4595ee6823ddc3883a2c1364055"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[MUMPS_seq.download]]
-    sha256 = "bf80e2eae0f42beb21266d2ee318c71aa4f3818c9bb82a024839e5e85204b37c"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.armv7l-linux-gnueabihf-libgfortran5.tar.gz"
+    sha256 = "4b8b33ebc050174b025c2f43f13a6c0b1cdf828ef341a874faf00888a4b95e54"
+    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.200+0/MUMPS_seq.v500.800.200.armv7l-linux-gnueabihf-libgfortran5.tar.gz"
 [[MUMPS_seq]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "ddb933faba5152a50fb55ea39d9b4bd0d335e926"
-libc = "musl"
-libgfortran_version = "3.0.0"
-os = "linux"
-
-    [[MUMPS_seq.download]]
-    sha256 = "185033154801b15697cf6bdc7f5ddf467f0f7881e56131dc444647bb21054d0f"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.armv7l-linux-musleabihf-libgfortran3.tar.gz"
-[[MUMPS_seq]]
-arch = "armv7l"
-call_abi = "eabihf"
-git-tree-sha1 = "e6fc022676a97f72724b2d9d197920efe91d3bd0"
-libc = "musl"
-libgfortran_version = "4.0.0"
-os = "linux"
-
-    [[MUMPS_seq.download]]
-    sha256 = "55ec24f4933ecb71bafdadc62f59115a0e153542b3de0eb59f96315ad849c6df"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.armv7l-linux-musleabihf-libgfortran4.tar.gz"
-[[MUMPS_seq]]
-arch = "armv7l"
-call_abi = "eabihf"
-git-tree-sha1 = "e8930c4cdc8105eafedc0ffc0bba53da8ab9f72b"
+git-tree-sha1 = "f8dcaa4b1764b9698b8ccdd0a8862e3bb073e0d9"
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[MUMPS_seq.download]]
-    sha256 = "cf4da24f44931547e3a35aa31b65951955ce0d593696aae377e0d86e744b1dab"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.armv7l-linux-musleabihf-libgfortran5.tar.gz"
+    sha256 = "85efed3a6d7c0116f88285b3dd6ae5e128f624e68378499aa7aedbb7db0aac7b"
+    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.200+0/MUMPS_seq.v500.800.200.armv7l-linux-musleabihf-libgfortran5.tar.gz"
 [[MUMPS_seq]]
 arch = "i686"
-git-tree-sha1 = "a18c535f47699bf4da22ab8b4da56dc627df820f"
-libc = "glibc"
-libgfortran_version = "3.0.0"
-os = "linux"
-
-    [[MUMPS_seq.download]]
-    sha256 = "a40bad6698cc411d951eeb227267039770c55902dbd744157b1be73aa2f5fff4"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.i686-linux-gnu-libgfortran3.tar.gz"
-[[MUMPS_seq]]
-arch = "i686"
-git-tree-sha1 = "c4c8148c3de23818d6c42df7e038c17e4c0e4a9d"
-libc = "glibc"
-libgfortran_version = "4.0.0"
-os = "linux"
-
-    [[MUMPS_seq.download]]
-    sha256 = "29bbb8368c9d146c4e204c2047b20c97b28906c091040634a2658896c591983e"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.i686-linux-gnu-libgfortran4.tar.gz"
-[[MUMPS_seq]]
-arch = "i686"
-git-tree-sha1 = "bb9585f8885fb473906a6632f075676c14ab7578"
+git-tree-sha1 = "8e4a5734b93c45a958f02c2a0d28e94a317fe21e"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[MUMPS_seq.download]]
-    sha256 = "137c57a4ad065daaab51ef3b00d446eb9dd2354599c0349987cbb535c374f183"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.i686-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "a044768826afef2b32bd71dd42f9be142c09e729f9e0c8bb4864789854d1e5b9"
+    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.200+0/MUMPS_seq.v500.800.200.i686-linux-gnu-libgfortran5.tar.gz"
 [[MUMPS_seq]]
 arch = "i686"
-git-tree-sha1 = "1d131d8662a7c33ca9bbdaed0a95b6f974df51d9"
-libc = "musl"
-libgfortran_version = "3.0.0"
-os = "linux"
-
-    [[MUMPS_seq.download]]
-    sha256 = "d51bb634b6dfb1a52f37990940ef9717e62ec62510808cedeff1ce0863abcf91"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.i686-linux-musl-libgfortran3.tar.gz"
-[[MUMPS_seq]]
-arch = "i686"
-git-tree-sha1 = "3efdf8a9d91fc1d45079092c2c3fb89bd46bc8a4"
-libc = "musl"
-libgfortran_version = "4.0.0"
-os = "linux"
-
-    [[MUMPS_seq.download]]
-    sha256 = "38e2d5839a636ae5e7003dec0166875634a634ee95a00a84cd6ae90dadb8e216"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.i686-linux-musl-libgfortran4.tar.gz"
-[[MUMPS_seq]]
-arch = "i686"
-git-tree-sha1 = "52f9cea2db5986fb65784a2dff87c087b414b82d"
+git-tree-sha1 = "d4a6ab5ec73151444fd1777d01faa575c76443a8"
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[MUMPS_seq.download]]
-    sha256 = "ee89708463ee2c0c132230926ebc35e2da0ac5cd6de01ecbfd0729acaaf5246e"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.i686-linux-musl-libgfortran5.tar.gz"
+    sha256 = "f8708f2c45fa1d1ff25a409948456916836065797b036e7839aebb593dcc08ec"
+    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.200+0/MUMPS_seq.v500.800.200.i686-linux-musl-libgfortran5.tar.gz"
 [[MUMPS_seq]]
 arch = "i686"
-git-tree-sha1 = "6be7337a4764305a0d4da518c07ae74bc01b4386"
-libgfortran_version = "3.0.0"
-os = "windows"
-
-    [[MUMPS_seq.download]]
-    sha256 = "7073012b9e4363bd3f1b117629e295ab11539924e720c37296ab6f3453d07d2e"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.i686-w64-mingw32-libgfortran3.tar.gz"
-[[MUMPS_seq]]
-arch = "i686"
-git-tree-sha1 = "e75d92aa043e95e079cd3f0464231a8fe6be7c0a"
-libgfortran_version = "4.0.0"
-os = "windows"
-
-    [[MUMPS_seq.download]]
-    sha256 = "d17e5912f452df1869235ac5cb856630c90ef681d3c7d52885c17f5adb05272e"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.i686-w64-mingw32-libgfortran4.tar.gz"
-[[MUMPS_seq]]
-arch = "i686"
-git-tree-sha1 = "ca885085d1ca27683b58c7e84c5e94754dba0150"
+git-tree-sha1 = "b8937a4a034e317235e706da5c8999f618be7a20"
 libgfortran_version = "5.0.0"
 os = "windows"
 
     [[MUMPS_seq.download]]
-    sha256 = "c4a2eb88779c9e14418c8d5b5cf9aa1b53eb914cb17f503c6a1ad92c77a329a0"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.i686-w64-mingw32-libgfortran5.tar.gz"
+    sha256 = "142bc907af606799e1e0e7d161439f4c21550a0ca9de39de510e95533474474f"
+    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.200+0/MUMPS_seq.v500.800.200.i686-w64-mingw32-libgfortran5.tar.gz"
 [[MUMPS_seq]]
 arch = "powerpc64le"
-git-tree-sha1 = "58fc5d8e6aaacb2a19522fb75a19950971dba373"
-libc = "glibc"
-libgfortran_version = "3.0.0"
-os = "linux"
-
-    [[MUMPS_seq.download]]
-    sha256 = "7be14ec289695e742199b85b1aac2f8d3a66fcf409336436c12ca14e01e25865"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.powerpc64le-linux-gnu-libgfortran3.tar.gz"
-[[MUMPS_seq]]
-arch = "powerpc64le"
-git-tree-sha1 = "2e94b71a7b29e4c4e8f197f962e6f429fbc53508"
-libc = "glibc"
-libgfortran_version = "4.0.0"
-os = "linux"
-
-    [[MUMPS_seq.download]]
-    sha256 = "d292c5107e43ef9d269658a89bab15c6e56d9f0b29cfbf3d4597f28f61a9a242"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.powerpc64le-linux-gnu-libgfortran4.tar.gz"
-[[MUMPS_seq]]
-arch = "powerpc64le"
-git-tree-sha1 = "c338bcc38f97fb725c13b8c0634db0b24235b6b6"
+git-tree-sha1 = "f57dd23df725450cb408302d6482f6f4ec52857c"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[MUMPS_seq.download]]
-    sha256 = "3f99b7b4737652e38b543e4331e670dc9d525d77f810d3af1c61d918c9a404fc"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.powerpc64le-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "61e3cfc837b16224f0cf66eaec4d48a32d5acd944b1c1d915752e329d0951cc0"
+    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.200+0/MUMPS_seq.v500.800.200.powerpc64le-linux-gnu-libgfortran5.tar.gz"
 [[MUMPS_seq]]
 arch = "x86_64"
-git-tree-sha1 = "50af95289d2b5fd3e50fc84057ec2fc67d1dac76"
-libgfortran_version = "3.0.0"
-os = "macos"
-
-    [[MUMPS_seq.download]]
-    sha256 = "4e86816b536f796de55bb5dd0fcea35e77897f4cec9129af1293567cc8a6e908"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.x86_64-apple-darwin-libgfortran3.tar.gz"
-[[MUMPS_seq]]
-arch = "x86_64"
-git-tree-sha1 = "224fc0857e433e409771fb32d65223fbbb45f935"
-libgfortran_version = "4.0.0"
-os = "macos"
-
-    [[MUMPS_seq.download]]
-    sha256 = "f449c457571a42988511b916c4e5661689313f2d8a1e8fbc2995d0fa42f97592"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.x86_64-apple-darwin-libgfortran4.tar.gz"
-[[MUMPS_seq]]
-arch = "x86_64"
-git-tree-sha1 = "689de63524c95a13ba5afb80abd42b41f34d0a3b"
+git-tree-sha1 = "c83fa11f46ac7114458eb60161f61b6e61dd70de"
 libgfortran_version = "5.0.0"
 os = "macos"
 
     [[MUMPS_seq.download]]
-    sha256 = "43a6cb2b0dbb53b7a457f4db1b8228aaa3c44ea3e855e7b68290dafacb4a4d81"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.x86_64-apple-darwin-libgfortran5.tar.gz"
+    sha256 = "eb7cf74a241a99cffb0e41717466a63c20d917e667b5cc6313efeb288992558c"
+    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.200+0/MUMPS_seq.v500.800.200.x86_64-apple-darwin-libgfortran5.tar.gz"
 [[MUMPS_seq]]
 arch = "x86_64"
-git-tree-sha1 = "fa0f8a2205cabe825c178e0bdd83921427393f45"
-libc = "glibc"
-libgfortran_version = "3.0.0"
-os = "linux"
-
-    [[MUMPS_seq.download]]
-    sha256 = "a9c5ebcd6aec37752c064468926f6f07e6f98dd4946830c1d50945670b27f012"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.x86_64-linux-gnu-libgfortran3.tar.gz"
-[[MUMPS_seq]]
-arch = "x86_64"
-git-tree-sha1 = "c602055b747f0106d099e72731041eca8418f87b"
-libc = "glibc"
-libgfortran_version = "4.0.0"
-os = "linux"
-
-    [[MUMPS_seq.download]]
-    sha256 = "2776cfb0728a1af0fe5ef2225090323a8890e90370270352c6c35a664ceab68a"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.x86_64-linux-gnu-libgfortran4.tar.gz"
-[[MUMPS_seq]]
-arch = "x86_64"
-git-tree-sha1 = "86b81e7113906bb30204333c7d891bac359b60e2"
+git-tree-sha1 = "7017e9eeacc2a534938ac4989ea84c340bcb1938"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[MUMPS_seq.download]]
-    sha256 = "4b2ad8892eb224b0537bbdf23f89e32f8d8f3bfdf63ccb6113ea42db9dad0df2"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.x86_64-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "ff5631de6ab59525fc4145bafa9e81629654f7ba7986693c3b8852015b7c0e2b"
+    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.200+0/MUMPS_seq.v500.800.200.x86_64-linux-gnu-libgfortran5.tar.gz"
 [[MUMPS_seq]]
 arch = "x86_64"
-git-tree-sha1 = "194b26dafaaa8344aa286e2364812d4a68d336d4"
-libc = "musl"
-libgfortran_version = "3.0.0"
-os = "linux"
-
-    [[MUMPS_seq.download]]
-    sha256 = "f4c9ff804fdf611552b667ac3d774474638b7e6f9710b1aa52f35ca3269a7f07"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.x86_64-linux-musl-libgfortran3.tar.gz"
-[[MUMPS_seq]]
-arch = "x86_64"
-git-tree-sha1 = "5ee6010a6bb7abd7ca208110368e1cefbb9caf84"
-libc = "musl"
-libgfortran_version = "4.0.0"
-os = "linux"
-
-    [[MUMPS_seq.download]]
-    sha256 = "d575565cae5e7b5ef27ca0c58b8bb2d214ee8b7940d36ca5aa6c49ea4baf27e1"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.x86_64-linux-musl-libgfortran4.tar.gz"
-[[MUMPS_seq]]
-arch = "x86_64"
-git-tree-sha1 = "a7f3dc508d81ec8f1d59e3a2c71d98cb4015d707"
+git-tree-sha1 = "903a4dd02891a000e700328dec569ec802cece20"
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[MUMPS_seq.download]]
-    sha256 = "6cb2e10e39a568e65280323dfef05c31e68adb04c0f2e6fabc99ad5111144b7e"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.x86_64-linux-musl-libgfortran5.tar.gz"
+    sha256 = "c734a9584a688cd79088fe9eabe935dad92b2d933cdea85ec01f6a5d463921d1"
+    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.200+0/MUMPS_seq.v500.800.200.x86_64-linux-musl-libgfortran5.tar.gz"
 [[MUMPS_seq]]
 arch = "x86_64"
-git-tree-sha1 = "e1f4504a1713312c0d0245d982088de9dadbe97f"
-libgfortran_version = "3.0.0"
-os = "freebsd"
-
-    [[MUMPS_seq.download]]
-    sha256 = "b089644517d0284afee126713d00ec7cdec960fd922d2b76f22d705a7778e30e"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.x86_64-unknown-freebsd-libgfortran3.tar.gz"
-[[MUMPS_seq]]
-arch = "x86_64"
-git-tree-sha1 = "97d1327d233617b88451aaedd2d720191b438923"
-libgfortran_version = "4.0.0"
-os = "freebsd"
-
-    [[MUMPS_seq.download]]
-    sha256 = "0f9e27c82180094db38acefb961f63587b9b9be8a8c728ddceab797ff300b52a"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.x86_64-unknown-freebsd-libgfortran4.tar.gz"
-[[MUMPS_seq]]
-arch = "x86_64"
-git-tree-sha1 = "169c41b213cfb123abc50e91269cdfc606a3dff5"
+git-tree-sha1 = "59e6ff0a5719653a0be4a8e646299bfe62188985"
 libgfortran_version = "5.0.0"
 os = "freebsd"
 
     [[MUMPS_seq.download]]
-    sha256 = "111622ca365f0a90314c3112521890be6b90e5e412c229b5ef1bdc0ce39db673"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.x86_64-unknown-freebsd-libgfortran5.tar.gz"
+    sha256 = "9202e4aa0b490c38f447584f8a2a527e4485c41545793b9e064121ad937d98e6"
+    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.200+0/MUMPS_seq.v500.800.200.x86_64-unknown-freebsd-libgfortran5.tar.gz"
 [[MUMPS_seq]]
 arch = "x86_64"
-git-tree-sha1 = "fae6d23f48cb67734c823f7de90a9e3b1389393f"
-libgfortran_version = "3.0.0"
-os = "windows"
-
-    [[MUMPS_seq.download]]
-    sha256 = "04518758d50fa4717a52d37c118a2b4f578ea3c47c827fcbd26b496d6d447351"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.x86_64-w64-mingw32-libgfortran3.tar.gz"
-[[MUMPS_seq]]
-arch = "x86_64"
-git-tree-sha1 = "f9dedc9b53609e8db477e3eb3acd3f12f7a3e637"
-libgfortran_version = "4.0.0"
-os = "windows"
-
-    [[MUMPS_seq.download]]
-    sha256 = "6112888cbe8d82addbbd74bdf11faaf938ec0ed435232969d56b9b64702b249e"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.x86_64-w64-mingw32-libgfortran4.tar.gz"
-[[MUMPS_seq]]
-arch = "x86_64"
-git-tree-sha1 = "a0dee9be76b37e535c7b081fc89a49ebd55d3d32"
+git-tree-sha1 = "92c015c37d2aa3c8faed493f71a45136f2d4915b"
 libgfortran_version = "5.0.0"
 os = "windows"
 
     [[MUMPS_seq.download]]
-    sha256 = "52364c5b20392e1e383e416210ef5c99c13b92405551a5026cac33b83e09d3d5"
-    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.100+0/MUMPS_seq.v500.800.100.x86_64-w64-mingw32-libgfortran5.tar.gz"
+    sha256 = "4fe669d14d3106219050e1176c32964e739cf003f2453bd116d89f9a3cb81950"
+    url = "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.800.200+0/MUMPS_seq.v500.800.200.x86_64-w64-mingw32-libgfortran5.tar.gz"
