@@ -5,15 +5,15 @@ using CompilerSupportLibraries_jll
 using METIS_jll
 using libblastrampoline_jll
 JLLWrappers.@generate_wrapper_header("MUMPS_seq")
-JLLWrappers.@declare_library_product(libcmumps, "libcmumps.so")
-JLLWrappers.@declare_library_product(libdmumps, "libdmumps.so")
 JLLWrappers.@declare_library_product(libsmumps, "libsmumps.so")
+JLLWrappers.@declare_library_product(libdmumps, "libdmumps.so")
+JLLWrappers.@declare_library_product(libcmumps, "libcmumps.so")
 JLLWrappers.@declare_library_product(libzmumps, "libzmumps.so")
 function __init__()
     JLLWrappers.@generate_init_header(CompilerSupportLibraries_jll, METIS_jll, libblastrampoline_jll)
     JLLWrappers.@init_library_product(
-        libcmumps,
-        "lib/libcmumps.so",
+        libsmumps,
+        "lib/libsmumps.so",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
@@ -24,8 +24,8 @@ function __init__()
     )
 
     JLLWrappers.@init_library_product(
-        libsmumps,
-        "lib/libsmumps.so",
+        libcmumps,
+        "lib/libcmumps.so",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
